@@ -659,6 +659,7 @@ button:focus-visible,
     padding: 12px 14px;
     display: flex;
     flex-direction: column;
+    overflow-wrap: anywhere;
     gap: 10px;
     transition: border-color var(--t);
     -webkit-tap-highlight-color: transparent;
@@ -688,7 +689,6 @@ button:focus-visible,
     font-weight: 600;
     font-size: 0.95rem;
     cursor: pointer;
-    overflow-wrap: anywhere;
 }
 .fc-name .fname > .ic:first-child {
     position: absolute;
@@ -748,7 +748,6 @@ button:focus-visible,
 .fc-hash-val {
     font-family: var(--font-mono);
     font-size: 0.85em;
-    word-break: break-all;
     line-height: 1.4;
 }
 .fc-hash-copy {

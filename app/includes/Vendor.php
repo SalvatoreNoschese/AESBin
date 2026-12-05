@@ -30,18 +30,21 @@ final class Vendor
         [
             // public/vendor/altcha/
             "name" => "ALTCHA",
-            "version" => "3.7.0",
+            "version" => "3.8.0",
             "url" => "https://github.com/altcha-org/altcha",
             "license" => "MIT",
             "role" => "altcha",
         ],
         [
-            // app/vendor/altcha-lib-php/
-            "name" => "ALTCHA-PHP",
-            "version" => "2.4.0", // upstream package root, verbatim; see docs/vendored-libraries.md § altcha-lib-php
-            "url" => "https://github.com/altcha-org/altcha-lib-php",
+            // public/vendor/prism/: only prism.min.js, concatenated from unmodified
+            // upstream components. The theme
+            // (public/assets/css/prism-aesbin.css) is ours and lives outside
+            // vendor/.
+            "name" => "Prism",
+            "version" => "1.30.0", // hand-assembled; recipe in docs/vendored-libraries.md § Prism
+            "url" => "https://github.com/PrismJS/prism",
             "license" => "MIT",
-            "role" => "altcha_php",
+            "role" => "prism",
         ],
         [
             // public/vendor/kjua/
@@ -60,17 +63,6 @@ final class Vendor
             "role" => "pdfjs",
         ],
         [
-            // public/vendor/prism/: only prism.min.js, concatenated from unmodified
-            // upstream components. The theme
-            // (public/assets/css/prism-aesbin.css) is ours and lives outside
-            // vendor/.
-            "name" => "Prism",
-            "version" => "1.30.0", // hand-assembled; recipe in docs/vendored-libraries.md § Prism
-            "url" => "https://github.com/PrismJS/prism",
-            "license" => "MIT",
-            "role" => "prism",
-        ],
-        [
             // app/vendor/passkeys-php/: see docs/vendored-libraries.md § passkeys-php and
             // NOTICE.md there for attribution to Lukas Buchs, whose code this
             // library builds on.
@@ -79,6 +71,14 @@ final class Vendor
             "url" => "https://github.com/report-uri/passkeys-php",
             "license" => "MIT",
             "role" => "webauthn",
+        ],
+        [
+            // app/vendor/altcha-lib-php/
+            "name" => "ALTCHA-PHP",
+            "version" => "2.4.0", // upstream package root, verbatim; see docs/vendored-libraries.md § altcha-lib-php
+            "url" => "https://github.com/altcha-org/altcha-lib-php",
+            "license" => "MIT",
+            "role" => "altcha_php",
         ],
         [
             // public/assets/fonts/: Google Fonts' Latin subset, variable

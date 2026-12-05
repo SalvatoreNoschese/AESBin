@@ -66,6 +66,15 @@ if (is_file($cacheFile)) {
             } elseif (($cached["status"] ?? "") === "error") {
                 $cached["error"] = __("err_github_unexpected");
             }
+            // The cache stores what GitHub said (latest), not what is
+            // installed: after an upgrade within the TTL, "current" and
+            // "has_update" from the old version would keep the banner up.
+            // Recompute both against the running version.
+            $cached["current"] = AESBIN_VERSION;
+            $cached["has_update"] =
+                ($cached["status"] ?? "") === "ok" &&
+                is_string($cached["latest"] ?? null) &&
+                version_compare($cached["latest"], AESBIN_VERSION) > 0;
             json_response($cached);
         }
     }
