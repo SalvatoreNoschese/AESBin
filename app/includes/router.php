@@ -357,6 +357,7 @@ if (!str_starts_with($uri, "/api/") && $uri !== "/") {
     // A public page like share and privacy: the visitor's language (their
     // pick, else the browser's), not the owner's.
     Lang::load(detect_visitor_lang());
+    allow_sandboxed_opener(); // or a broken share link shows a browser error
     http_response_code(404);
     $errorCode = 404;
     require AESBIN_APP_DIR . "/views/error.php";

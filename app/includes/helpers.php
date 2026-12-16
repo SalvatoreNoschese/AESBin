@@ -314,7 +314,8 @@ function request_from_own_page(): bool
  * The security headers every PHP response carries, whoever answers: the
  * application (through csp_header()) and the installer (app/setup/index.php),
  * which does not load bootstrap.php. One list, so the two cannot drift
- * apart; public/.htaccess repeats it for the static files. The
+ * apart; public/.htaccess repeats it for the static files, where
+ * Cross-Origin-Opener-Policy is left out on purpose. The
  * Content-Security-Policy is not part of it: each of the two has its own.
  */
 function security_headers(): void
