@@ -389,26 +389,21 @@ function csp_header(): void
 /**
  * ALTCHA widget strings from the lang files ("altcha_*" keys), for the
  * views to pass to window.$altcha.i18n.set().
+ *
+ * Only what the proof of work can show. The image/audio code challenge has
+ * more strings, but it appears only when the server asks for one, and
+ * AESBin never does.
  */
 function altcha_i18n_strings(): array
 {
     return [
         "ariaLinkLabel"        => __("altcha_aria_link_label"),
-        "cancel"               => __("cancel"),
-        "enterCode"            => __("altcha_enter_code"),
-        "enterCodeAria"        => __("altcha_enter_code_aria"),
-        "enterCodeFromImage"   => __("altcha_enter_code_from_image"),
         "error"                => __("altcha_error"),
         "expired"              => __("altcha_expired"),
         "footer"               => __("altcha_footer"),
-        "getAudioChallenge"    => __("altcha_get_audio_challenge"),
         "label"                => __("altcha_label"),
-        "loading"              => __("altcha_loading"),
-        "reload"               => __("altcha_reload"),
-        "verificationRequired" => __("altcha_verification_required"),
         "verified"             => __("altcha_verified"),
         "verifying"            => __("altcha_verifying"),
-        "verify"               => __("altcha_verify"),
         "waitAlert"            => __("altcha_wait_alert"),
     ];
 }

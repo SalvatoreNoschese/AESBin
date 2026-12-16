@@ -35,15 +35,15 @@
     const ICON_PREVIEWS = icon('eye');
 
     // Count on the corner of an icon button, as the header trash count:
-    // nothing for zero, "99+" past two digits. The link button carries the
-    // item's live links, download and preview the file's lifetime counts by share
-    // visitors. The tooltip (tip: a translated string with {count}) gives the
-    // exact figure and what it counts; has-tip shows it on a touch screen
+    // nothing for zero, but always exact, with no "99+". The link button
+    // carries the item's live links, download and preview the file's lifetime
+    // counts by share visitors. The tooltip (tip: a translated string with
+    // {count}) says what the figure counts; has-tip shows it on a touch screen
     // too, with a long press on the button (see helper.js).
     const countBadge = (n, tip) => {
         const v = Number(n) || 0;
         if (v <= 0) return '';
-        return `<span class="icon-badge has-tip" title="${esc(fmt(tip, { count: v }))}">${v > 99 ? '99+' : v}</span>`;
+        return `<span class="icon-badge has-tip" title="${esc(fmt(tip, { count: v }))}">${v}</span>`;
     };
 
     // The share figures panel, the same on home and on the activity page:
@@ -82,6 +82,7 @@
         'logout': 'user',
         'settings.deelevated': 'manual',
         'share.revoke': 'manual',
+        'share.failure': '',
         'login.failure': '',
         'passkey.failure': '',
         'recovery.failure': 'bad_phrase',
@@ -3847,7 +3848,7 @@
 
         _loadSettingsPanel = loadSettingsPanel;
 
-        // The ALTCHA widget (about 118 KB), only for the "Test on this
+        // The ALTCHA widget (about 127 KB), only for the "Test on this
         // device" button: added the first time Settings opens, not with
         // every dashboard load. A classic script, like the login page's
         // (see document-end.php): the widget copies document.currentScript's

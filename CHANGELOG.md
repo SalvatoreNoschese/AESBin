@@ -5,6 +5,22 @@ All notable changes to AESBin are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.4] - 2026-12-16
+
+### Added
+
+- The activity log says why access to a share link failed: wrong key or wrong password.
+
+### Changed
+
+- Updated the ALTCHA widget to 3.9.0 and `altcha-lib-php` to 2.5.0. The widget now needs Chrome/Edge 107+, Firefox 104+ or Safari 15.4+.
+- Removed the translations of ALTCHA's image/audio code challenge, which AESBin does not use.
+- The download, preview and link counts on a file's or folder's buttons show the exact number instead of "99+".
+
+### Fixed
+
+- On a phone, a count of three characters on those buttons broke onto several lines.
+
 ## [1.0.3] - 2026-12-05
 
 ### Changed
@@ -95,7 +111,8 @@ The full list, with the reasoning behind the non-obvious choices, is in
 `docs/features.md`; the security posture, including the risks accepted on
 purpose, in `SECURITY.md`.
 
-[1.0.2]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.3
+[1.0.4]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.4
+[1.0.3]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.3
 [1.0.2]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.2
 [1.0.1]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.1
 [1.0.0]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.0

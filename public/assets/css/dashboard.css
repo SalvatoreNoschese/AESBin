@@ -90,6 +90,9 @@ select.field-input {
     font-size: 0.62rem;
     font-weight: 700;
     line-height: 15px;
+    /* One line always: on a phone the badge is squeezed between its left
+       offset and the button's edge, and would break between digits. */
+    white-space: nowrap;
 }
 /* Share figures on file and folder buttons. On a phone these buttons are
    icon-only and wide, so the badge is anchored to the icon (the button's
@@ -108,12 +111,14 @@ select.field-input {
     .tree-actions .icon-badge {
         left: auto;
         right: 0;
-        transform: translate(45%, -50%);
+        /* A fixed overhang, not a share of the width: a long count grows
+           leftwards, instead of sliding under the next button. */
+        transform: translate(7px, -50%);
     }
     /* Tree rows are compact and their buttons unboxed: less rise, so the
        badge stays inside its row. */
     .tree-actions .icon-badge {
-        transform: translate(60%, -20%);
+        transform: translate(9px, -20%);
     }
 }
 /* A button's text beside its icon (file, folder and link actions): icons

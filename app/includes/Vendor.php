@@ -30,7 +30,7 @@ final class Vendor
         [
             // public/vendor/altcha/
             "name" => "ALTCHA",
-            "version" => "3.8.0",
+            "version" => "3.9.0",
             "url" => "https://github.com/altcha-org/altcha",
             "license" => "MIT",
             "role" => "altcha",
@@ -75,7 +75,7 @@ final class Vendor
         [
             // app/vendor/altcha-lib-php/
             "name" => "ALTCHA-PHP",
-            "version" => "2.4.0", // upstream package root, verbatim; see docs/vendored-libraries.md § altcha-lib-php
+            "version" => "2.5.0", // upstream package root, verbatim; see docs/vendored-libraries.md § altcha-lib-php
             "url" => "https://github.com/altcha-org/altcha-lib-php",
             "license" => "MIT",
             "role" => "altcha_php",

@@ -102,18 +102,20 @@ Refer to the [server documentation](https://altcha.org/docs/integration/server/)
 
 ## Supported Browsers
 
-ALTCHA works on modern browsers with **Web Crypto API** support (specifically `crypto.subtle` - [caniuse.com](https://caniuse.com/?search=subtle)).
+ALTCHA works on modern browsers with **Web Components**, **Web Crypto API** (`crypto.subtle` - [caniuse.com](https://caniuse.com/?search=subtle)) and modern CSS support (logical properties, `oklch()`, `dvh`).
 
 **Supported**:
 
-- Chrome 67+ (desktop & Android)
-- Edge 79+
-- Firefox 63+ (desktop & Android)
-- Safari 11+ (macOS & iOS)
-- Any browser supporting Web Components + Web Crypto
+- Chrome 107+ (desktop & Android)
+- Edge 107+
+- Firefox 104+ (desktop & Android)
+- Safari 15.4+ (macOS & iOS)
+
+The default colors use `light-dark()` (Chrome 123+, Edge 123+, Firefox 120+, Safari 17.5+). In older supported versions, those colors fall back to the browser defaults.
 
 **Not Supported**:
 
+- Older versions of the browsers above
 - Internet Explorer 11 (or older)
 
 ## Bundle Size
@@ -122,13 +124,13 @@ ALTCHA is optimized for performance:
 
 | Distribution                 | Size (GZIPped) |
 | ---------------------------- | -------------- |
-| ALTCHA                       | 34 kB          |
-| ALTCHA with all translations | 52 kB          |
+| ALTCHA                       | 40 kB          |
+| ALTCHA with all translations | 64 kB          |
 | Cloudflare Turnstile         | 85+ kB         |
 | hCaptcha                     | 250+ kB        |
 | reCAPTCHA                    | 300+ kB        |
 
-When GZIPped, it totals about 34 kB, making ALTCHA’s widget about ~90% smaller than reCAPTCHA.
+When GZIPped, it totals about 40 kB, making ALTCHA’s widget about ~90% smaller than reCAPTCHA.
 
 ## Content Security Policy (CSP)
 
@@ -214,6 +216,7 @@ For simple implementations, the widget supports a subset of configuration option
 ### Modal & Challenge Settings
 
 - **`codeChallengeDisplay`**: UI layout for the code-challenge modal (`'standard'`, `'overlay'`, or `'bottomsheet'`).
+- **`codeChallengeButtonsPlacement`**: Position of the audio and reload buttons relative to the code input (`'end'` or `'start'`). `'start'` places them before the input, so screen reader and keyboard users reach them first, and autofocuses the audio button when an audio challenge is available. (Default: `'end'`)
 - **`overlayContent`**: CSS selector for an element to be mirrored inside the overlay modal.
 - **`audioChallengeLanguage`**: Forces a specific language for audio-based challenges.
 - **`disableAutoFocus`**: Prevents the code-challenge modal from stealing focus when opened.
