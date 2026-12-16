@@ -337,6 +337,19 @@ function security_headers(): void
 }
 
 /**
+ * For the public visitor pages only: lets a sandboxed page open them.
+ * A tab opened from an iframe with sandbox="allow-popups" stays sandboxed,
+ * and a browser refuses to load in it a page that sends
+ * Cross-Origin-Opener-Policy: same-origin (WordPress Playground is one such
+ * iframe; a redirect in between changes nothing). Login and dashboard keep
+ * the header from security_headers().
+ */
+function allow_sandboxed_opener(): void
+{
+    header("Cross-Origin-Opener-Policy: unsafe-none");
+}
+
+/**
  * Emit the Content-Security-Policy and companion security headers.
  * All scripts are vendored, so no external origins and no admin-configurable
  * exceptions. Sent from PHP because some shared hosts (e.g. Altervista) do

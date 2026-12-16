@@ -236,6 +236,7 @@ if (preg_match('#^/s/([a-f0-9]{16})\z#', $uri, $_m)) {
     $shareToken = $_m[1];
     unset($_m);
     $honeypotName = $security->honeypotName();
+    allow_sandboxed_opener();
 
     // Its Exit button (share.js): ends this link's visit.
     visitor_cookie_forget($uri, $db, $crypto, $shareToken);
@@ -254,6 +255,7 @@ if (preg_match('#^/s/([a-f0-9]{16})\z#', $uri, $_m)) {
 // privacy_address, privacy_vat, privacy_email). With privacy_enabled off it
 // falls through to the 404 below.
 if ($uri === "/privacy" && $privacyEnabled) {
+    allow_sandboxed_opener(); // linked from the share page
     visitor_cookie_forget($uri, $db, $crypto);
     visitor_lang_choice($uri);
     $availableLangs = Lang::available();

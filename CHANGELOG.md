@@ -5,6 +5,12 @@ All notable changes to AESBin are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- Share links opened from a sandboxed page, such as WordPress Playground, were blocked by the browser (`NS_ERROR_DOM_COOP_FAILED`). Share and privacy pages no longer send `Cross-Origin-Opener-Policy: same-origin`; login and dashboard still do.
+
 ## [1.0.4] - 2026-12-16
 
 ### Added
