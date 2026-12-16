@@ -2813,13 +2813,15 @@ function logo_mark(): string
 }
 
 /**
- * The mark and the app name, a link to this installation's home: the
- * header of the share and privacy pages (aesbin-header-logo), the card of
- * the login, recovery, 404 and share steps (card-logo).
+ * The mark and the app name, a link: the header of the share and privacy
+ * pages (aesbin-header-logo), the card of the login, recovery, 404 and share
+ * steps (card-logo). It leads to this installation's home, or to $path: the
+ * share and 404 pages pass "help.html", since their visitors have no use for
+ * the owner's login.
  */
-function logo_link(string $class): string
+function logo_link(string $class, string $path = ""): string
 {
-    return '<a class="' . e($class) . '" href="' . e(base_url("")) . '">' . logo_mark() . " " . e(__("app_name")) . "</a>";
+    return '<a class="' . e($class) . '" href="' . e(base_url($path)) . '">' . logo_mark() . " " . e(__("app_name")) . "</a>";
 }
 
 /**

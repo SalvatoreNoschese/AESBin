@@ -29,7 +29,7 @@ require __DIR__ . "/partials/document-start.php";
 ?>
 
 <main class="card error-card">
-    <?= logo_link("card-logo") ?>
+    <?= logo_link("card-logo", "help.html") ?>
 
     <p class="error-code" aria-hidden="true"><?= (int) $errorCode ?></p>
     <h1 class="error-title"><?= e($errorTitle) ?></h1>

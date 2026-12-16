@@ -39,7 +39,7 @@ require __DIR__ . "/partials/document-start.php";
      while it shows. -->
 <main id="aesbin-viewer" hidden>
     <header class="aesbin-header">
-        <?= logo_link("aesbin-header-logo") ?>
+        <?= logo_link("aesbin-header-logo", "help.html") ?>
         <div class="aesbin-header-right">
             <span id="sv-share-url" hidden></span>
             <?php // "Copy link" without JavaScript and on desktop; share.js turns it
@@ -84,7 +84,7 @@ require __DIR__ . "/partials/document-start.php";
 <!-- Loading -->
 <main id="aesbin-loading" class="aesbin-screen">
     <div class="card">
-        <?= logo_link("card-logo") ?>
+        <?= logo_link("card-logo", "help.html") ?>
         <p class="card-hint js-required">
             <?= e(__("loading")) ?>
         </p>
@@ -94,7 +94,7 @@ require __DIR__ . "/partials/document-start.php";
 <!-- Key input (no #KEY in URL) -->
 <main id="aesbin-key-screen" class="aesbin-screen" hidden>
     <div class="card">
-        <?= logo_link("card-logo") ?>
+        <?= logo_link("card-logo", "help.html") ?>
         <p class="card-hint"><?= e(__("share_key_hint")) ?></p>
         <?php /* Masked like the password below, and for the same reason
            text and not type="password": a link's key does not belong in a
@@ -114,7 +114,7 @@ require __DIR__ . "/partials/document-start.php";
 <!-- Password prompt -->
 <main id="aesbin-pw-screen" class="aesbin-screen" hidden>
     <div class="card">
-        <?= logo_link("card-logo") ?>
+        <?= logo_link("card-logo", "help.html") ?>
         <p class="card-hint"><?= e(__("share_enter_password")) ?></p>
         <!-- Masked text, not type="password": this is one link's passphrase,
              not a site login, so password managers must not offer to save it.
@@ -138,7 +138,7 @@ require __DIR__ . "/partials/document-start.php";
 <!-- Error -->
 <main id="aesbin-error-screen" class="aesbin-screen" hidden>
     <div class="card">
-        <?= logo_link("card-logo") ?>
+        <?= logo_link("card-logo", "help.html") ?>
         <div class="alert alert-danger" id="aesbin-err-msg"></div>
     </div>
 </main>
