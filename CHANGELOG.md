@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- On share and "not found" pages the logo opens the help page instead of the owner's login.
+- On share, privacy and "not found" pages the logo opens the help page instead of the owner's login. The help page's title and the page of a broken share link no longer lead there either.
 
 ### Fixed
 

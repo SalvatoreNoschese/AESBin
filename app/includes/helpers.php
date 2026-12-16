@@ -2816,8 +2816,8 @@ function logo_mark(): string
  * The mark and the app name, a link: the header of the share and privacy
  * pages (aesbin-header-logo), the card of the login, recovery, 404 and share
  * steps (card-logo). It leads to this installation's home, or to $path: the
- * share and 404 pages pass "help.html", since their visitors have no use for
- * the owner's login.
+ * share, privacy and 404 pages pass "help.html", since their visitors have no
+ * use for the owner's login.
  */
 function logo_link(string $class, string $path = ""): string
 {

@@ -360,6 +360,8 @@ if (!str_starts_with($uri, "/api/") && $uri !== "/") {
     allow_sandboxed_opener(); // or a broken share link shows a browser error
     http_response_code(404);
     $errorCode = 404;
+    // A broken share link is a visitor's: home is the owner's login.
+    $errorHomeLink = !str_starts_with($uri, "/s/");
     require AESBIN_APP_DIR . "/views/error.php";
     exit();
 }

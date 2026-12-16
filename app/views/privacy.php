@@ -35,7 +35,7 @@ require __DIR__ . "/partials/document-start.php";
 
 <div>
     <header class="aesbin-header">
-        <?= logo_link("aesbin-header-logo") ?>
+        <?= logo_link("aesbin-header-logo", "help.html") ?>
         <div class="aesbin-header-right">
             <?php if (count($availableLangs) > 1): ?>
             <form class="privacy-lang-form" method="get" action="<?= e(base_url("privacy")) ?>">

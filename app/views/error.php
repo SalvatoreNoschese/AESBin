@@ -8,7 +8,8 @@
  * $skipCsrfToken (no session here, see AESBIN_SESSION_ROUTE in bootstrap.php)
  * and $requiresJs = false, so it renders in curl and text browsers.
  *
- * Input: int $errorCode, 403 or 404.
+ * Input: int $errorCode, 403 or 404; bool $errorHomeLink (optional, default
+ *        true), false to leave out the button to the home page.
  */
 
 declare(strict_types=1);
@@ -39,9 +40,11 @@ require __DIR__ . "/partials/document-start.php";
           // host_label() keeps the Host header to host characters. ?>
     <p class="request-url"><?= e("https://" . host_label() . (string) ($_SERVER["REQUEST_URI"] ?? "/")) ?></p>
 
+    <?php if ($errorHomeLink ?? true): ?>
     <a class="btn btn-primary btn-full" href="<?= e(base_url()) ?>">
         <?= e(__("err_back")) ?>
     </a>
+    <?php endif; ?>
 </main>
 
 <?php $footerCenter = true; require __DIR__ . "/partials/page-footer.php"; ?>

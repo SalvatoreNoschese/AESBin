@@ -51,8 +51,6 @@ body {
 }
 main { max-width: 760px; margin: 0 auto; }
 h1 { font-size: 1.7rem; margin: 0 0 6px; }
-h1 a.home { color: var(--text); text-decoration: none; }
-h1 a.home:hover { color: var(--accent); }
 h2 { font-size: 1.15rem; margin: 36px 0 12px; }
 h3 { font-size: 0.95rem; margin: 24px 0 10px; color: var(--text2); font-weight: 600; }
 p { color: var(--text2); }
@@ -94,11 +92,9 @@ code {
 <body>
 <main>
 
-<!-- "./" and not "/" or "../": this page is served at the application's root
-     URL (public/ on disk), which may itself be a subdirectory (/aesbin/). An absolute "/" would land on the
-     domain root and "../" one level above the install; "./" stays put and lets
-     DirectoryIndex serve index.php. -->
-<h1><a class="home" href="./">🔐 AESBin</a></h1>
+<!-- Not a link home: visitors reach this page from a share, and home is the
+     owner's login. -->
+<h1>🔐 AESBin</h1>
 <p class="lead">A self-hosted, single-user file manager that keeps everything it
 stores encrypted at rest, and runs on ordinary shared PHP hosting.</p>
 
