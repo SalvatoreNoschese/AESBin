@@ -177,7 +177,7 @@ button.link-inline {
     min-height: 100vh;
 }
 #main {
-    max-width: 980px;
+    max-width: 1008px;
     margin: 0 auto;
     padding: 20px 24px;
     flex: 1;
@@ -237,9 +237,9 @@ button.link-inline {
     display: flex;
     align-items: center;
     gap: 10px;
-    /* Header content aligned with #main (980px, 24px padding, centred);
+    /* Header content aligned with #main (1008px, 24px padding, centred);
        the bar itself is full-width. */
-    padding: 0 max(16px, calc((100% - 980px) / 2 + 24px));
+    padding: 0 max(16px, calc((100% - 1008px) / 2 + 24px));
     height: var(--header-h);
     background: var(--bg2);
     border-bottom: 1px solid var(--border);

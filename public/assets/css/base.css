@@ -826,8 +826,8 @@ button:focus-visible,
 .aesbin-header {
     background: var(--bg2);
     border-bottom: 1px solid var(--border);
-    /* Aligned with .aesbin-container (980px, 24px padding), as .app-header. */
-    padding: 0 max(16px, calc((100% - 980px) / 2 + 24px));
+    /* Aligned with .aesbin-container (1008px, 24px padding), as .app-header. */
+    padding: 0 max(16px, calc((100% - 1008px) / 2 + 24px));
     height: var(--header-h);
     display: flex;
     align-items: center;
@@ -853,7 +853,7 @@ button:focus-visible,
     gap: 8px;
 }
 .aesbin-container {
-    max-width: 980px;
+    max-width: 1008px;
     margin: 0 auto;
     padding: 24px;
 }
@@ -981,12 +981,12 @@ button:focus-visible,
 
 /* ── Footer ── */
 .page-footer {
-    padding: 24px max(16px, calc((100% - 980px) / 2 + 24px)) 16px;
+    padding: 24px max(16px, calc((100% - 1008px) / 2 + 24px)) 16px;
     font-size: 0.73rem;
     color: var(--text3);
 }
 .page-footer-center {
-    /* Single-card pages (login, recovery, 404) have no 980px column to
+    /* Single-card pages (login, recovery, 404) have no 1008px column to
        align with. */
     padding-inline: 16px;
     text-align: center;

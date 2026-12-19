@@ -180,7 +180,7 @@ ErrorDocument 403 /index.php
     # form-action, frame-ancestors and base-uri do not inherit default-src, so
     # they are spelled out; img-src 'self' is for the favicon.
     <Files "help.html">
-        Header always set Content-Security-Policy "default-src 'none'; style-src 'sha256-9vM8U3LcmMJDzK3d4v4ZhXgG9hXXpgS0DnyWzBPCGXE='; img-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+        Header always set Content-Security-Policy "default-src 'none'; style-src 'sha256-tk7GrMYta0OaHEgzTEq0bTmpxsqJ28YVZ233AjtOawA='; img-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
     </Files>
 
     # ── Cache for static files ───────────────────────────────────────────────
