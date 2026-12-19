@@ -12,8 +12,8 @@ permissions:
 # The comment names the release; update both together.
 
 jobs:
-  php:
-    name: php -l (PHP ${{ matrix.php }})
+  lint:
+    name: bin/lint.sh (PHP ${{ matrix.php }})
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -33,9 +33,7 @@ jobs:
           coverage: none
 
       - name: Run project checks
-        run: |
-          chmod +x bin/lint.sh
-          ./bin/lint.sh
+        run: sh bin/lint.sh
 
   phpstan:
     name: PHPStan
