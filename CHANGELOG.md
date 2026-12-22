@@ -5,11 +5,13 @@ All notable changes to AESBin are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.0.5] - 2026-12-22
 
 ### Changed
 
 - On share, privacy and "not found" pages the logo opens the help page instead of the owner's login. The help page's title and the page of a broken share link no longer lead there either.
+- Updated the ALTCHA widget to 3.9.1.
+- The page content is slightly wider: 960px on the dashboard, the share and privacy pages and the help page.
 
 ### Fixed
 
@@ -121,6 +123,7 @@ The full list, with the reasoning behind the non-obvious choices, is in
 `docs/features.md`; the security posture, including the risks accepted on
 purpose, in `SECURITY.md`.
 
+[1.0.5]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.5
 [1.0.4]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.4
 [1.0.3]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.3
 [1.0.2]: https://github.com/SalvatoreNoschese/AESBin/releases/tag/v1.0.2

@@ -6,7 +6,7 @@ AESBin ships with the following third-party libraries. No CDN, no npm and no Com
 
 | Library | Directory | Version | Licence | Purpose |
 |---------|-----------|---------|---------|---------|
-| [altcha-org/altcha](https://github.com/altcha-org/altcha) | `public/vendor/altcha/` | 3.9.0 | MIT | Captcha widget |
+| [altcha-org/altcha](https://github.com/altcha-org/altcha) | `public/vendor/altcha/` | 3.9.1 | MIT | Captcha widget |
 | [PrismJS/prism](https://github.com/PrismJS/prism) | `public/vendor/prism/` | 1.30.0 | MIT | Syntax highlighting |
 | [lrsjng/kjua](https://github.com/lrsjng/kjua) | `public/vendor/kjua/` | 0.10.0 | MIT (in its README) | QR codes |
 | [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | `public/vendor/pdfjs/` | 6.5.438 | Apache-2.0 | PDF preview (includes pdf.worker) |

@@ -30,7 +30,7 @@ final class Vendor
         [
             // public/vendor/altcha/
             "name" => "ALTCHA",
-            "version" => "3.9.0",
+            "version" => "3.9.1",
             "url" => "https://github.com/altcha-org/altcha",
             "license" => "MIT",
             "role" => "altcha",

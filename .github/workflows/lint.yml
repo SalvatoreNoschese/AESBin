@@ -51,7 +51,7 @@ jobs:
           extensions: sodium, openssl, pdo_mysql, fileinfo, mbstring, curl
           # Pinned to a release that passes; bin/lint.sh uses the latest one
           # locally and offers to raise this line when it passes too.
-          tools: phpstan:2.4.0
+          tools: phpstan:2.4.1
           coverage: none
 
       # Level and paths come from bin/tools/phpstan.neon, shared with bin/lint.sh.
